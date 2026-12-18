@@ -16,7 +16,7 @@ $ ./profile.sh --init
 │  Syed Asad Jafri                                 │
 │  Software Engineer — Backend & AI Automation     │
 │  Karachi, Pakistan                              │
-│  asadjaffri79315@gmail.com                       │
+│  s.asadjafri9@gmail.com                       │
 └─────────────────────────────────────────────────┘
 ```
 
