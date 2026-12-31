@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 220" width="412" height="220" role="img" aria-label="KhataLens — Handwritten ledgers → structured data + RAG">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .num { font-variant-numeric: tabular-nums; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.86); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(0.85); }
+      100% { opacity: 0; transform: scale(1.9); }
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.15); opacity: 0.45; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
+    .bar-anim { transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }
+    .signal-flow { animation: dashFlow 3s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .bar-anim, .signal-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="spec-flag-khatalens-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-flag-khatalens-light">
+      <rect x="0.5" y="0.5" width="411" height="219" rx="14" />
+    </clipPath>
+
+  </defs>
+  <rect x="0.5" y="0.5" width="411" height="219" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="1.5" y="1.5" width="409" height="217" rx="13" fill="none" stroke="url(#spec-flag-khatalens-light)" stroke-width="1" />
+  <text x="24" y="32" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.0" fill="#57606A">01</text>
+  
+  <rect x="258" y="16" width="108" height="24" rx="12" fill="#047857" fill-opacity="0.10" stroke="#047857" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="272" cy="28" r="3.2" fill="#047857" class="pulse-dot" />
+  <text x="323.0" y="32" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#047857">LIVE · OSS</text>
+  <text x="388" y="33" text-anchor="end" class="sans" font-size="15" font-weight="600" fill="#57606A">↗</text>
+
+  <g transform="translate(332, 46)">
+    <rect x="0" y="0" width="56" height="40" rx="9" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+    <path d="M12 15 V9 H18 M38 9 H44 V15 M12 25 V31 H18 M38 31 H44 V25" fill="none" stroke="#047857" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="16" x2="36" y2="16" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="21" x2="40" y2="21" stroke="#4D7C0F" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="16" y1="26" x2="30" y2="26" stroke="#57606A" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+  <text x="24" y="74" class="sans" font-size="21" font-weight="750" letter-spacing="-0.4" fill="#0D1117">KhataLens</text>
+  <text x="24" y="106" class="mono" font-size="11.5" font-weight="600" fill="#4D7C0F">Handwritten ledgers → structured data + RAG</text>
+
+  <text x="24" y="132" class="sans" font-size="12.5" fill="#334155">Extracts entries from physical khata photos via Gemini OCR,</text>
+  <text x="24" y="150" class="sans" font-size="12.5" fill="#334155">enabling English &amp; Roman Urdu semantic queries over SQL.</text>
+
+  <rect x="24" y="174" width="70" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="59.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">FastAPI</text>
+  <rect x="101" y="174" width="56" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="129.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">React</text>
+  <rect x="164" y="174" width="92" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="210.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">TypeScript</text>
+  <rect x="263" y="174" width="92" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="309.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">PostgreSQL</text>
+</svg>

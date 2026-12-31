@@ -1,24 +1,32 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2">
-    <img src="./assets/hero-dark.svg?v=2" width="880" alt="Asad Jafri — Software Engineer building backend, full-stack, and AI systems">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg">
+    <img src="./assets/dark/hero.svg" width="840" height="286" alt="Asad Jafri — Software Engineer building backend, full-stack, and AI systems">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://asadjafri.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-site-light.svg"><img src="./assets/pill-site-dark.svg" height="34" alt="asadjafri.me"></picture></a>
+  <a href="https://asadjafri.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-site.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-site.svg"><img src="./assets/dark/cta-site.svg" width="164" height="36" alt="Portfolio — asadjafri.me"></picture></a>
   &nbsp;
-  <a href="https://linkedin.com/in/s-m-asadjafri"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg"><img src="./assets/pill-linkedin-dark.svg" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://linkedin.com/in/s-m-asadjafri"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-linkedin.svg"><img src="./assets/dark/cta-linkedin.svg" width="134" height="36" alt="LinkedIn"></picture></a>
   &nbsp;
-  <a href="mailto:s.asadjafri9@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg"><img src="./assets/pill-email-dark.svg" height="34" alt="s.asadjafri9@gmail.com"></picture></a>
+  <a href="mailto:s.asadjafri9@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-email.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-email.svg"><img src="./assets/dark/cta-email.svg" width="236" height="36" alt="Email s.asadjafri9@gmail.com"></picture></a>
+  &nbsp;
+  <a href="https://asadjafri.me/Asad_Jafri_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-resume.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-resume.svg"><img src="./assets/dark/cta-resume.svg" width="152" height="36" alt="Resume / CV"></picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg">
-    <img src="./assets/bento-dark.svg" width="880" alt="GitHub activity cadence and engineering milestones">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cadence.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/cadence.svg">
+    <img src="./assets/dark/cadence.svg" width="478" height="242" alt="01 — GitHub Cadence (12M)">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/milestones.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/milestones.svg">
+    <img src="./assets/dark/milestones.svg" width="346" height="242" alt="02 — Milestones and Impact">
   </picture>
 </p>
 
@@ -26,51 +34,67 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-work-light.svg">
-    <img src="./assets/sec-work-dark.svg" width="880" alt="03 — Selected Work">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-work.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-work.svg">
+    <img src="./assets/dark/sec-work.svg" width="840" height="36" alt="03 — Selected Work">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asadjafri9/KeySpeak"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-keyspeak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-keyspeak-light.svg"><img src="./assets/proj-keyspeak-dark.svg" width="49%" alt="KeySpeak — Local macOS speech-to-text menu bar app"></picture></a>
-  <a href="https://github.com/Asadjafri9/KhataLens"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-khatalens-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-khatalens-light.svg"><img src="./assets/proj-khatalens-dark.svg" width="49%" alt="KhataLens — AI ledger platform with Gemini OCR and bilingual RAG"></picture></a>
+  <a href="https://github.com/Asadjafri9/KhataLens"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-khatalens.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-khatalens.svg"><img src="./assets/dark/proj-khatalens.svg" width="412" height="220" alt="KhataLens — Handwritten ledgers to structured data and bilingual RAG"></picture></a>
+  &nbsp;
+  <a href="https://skillprep.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-skillprep.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-skillprep.svg"><img src="./assets/dark/proj-skillprep.svg" width="412" height="220" alt="SkillPrep — Real-time duplex voice interviews over WebSockets"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://skillprep.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-skillprep-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-skillprep-light.svg"><img src="./assets/proj-skillprep-dark.svg" width="49%" alt="SkillPrep — Real-time AI voice interview practice"></picture></a>
-  <a href="https://github.com/Asadjafri9/ajaia-docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-ajaia-docs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-ajaia-docs-light.svg"><img src="./assets/proj-ajaia-docs-dark.svg" width="49%" alt="Ajaia Docs — Real-time collaborative document editor"></picture></a>
+  <a href="https://github.com/Asadjafri9/KeySpeak"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-keyspeak.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-keyspeak.svg"><img src="./assets/dark/proj-keyspeak.svg" width="412" height="168" alt="KeySpeak — 100% local macOS speech-to-text menu bar app"></picture></a>
+  &nbsp;
+  <a href="https://github.com/Asadjafri9/ajaia-docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-ajaia-docs.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-ajaia-docs.svg"><img src="./assets/dark/proj-ajaia-docs.svg" width="412" height="168" alt="Ajaia Docs — Real-time collaborative document editor"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asadjafri9/ai-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-voice-receptionist-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-voice-receptionist-light.svg?v=2"><img src="./assets/proj-voice-receptionist-dark.svg?v=2" width="49%" alt="AI Voice Receptionist — 24/7 Vapi receptionist and admin dashboard"></picture></a>
-  <a href="https://github.com/Asadjafri9/Restaurant-Ai-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-restaurant-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-restaurant-agent-light.svg"><img src="./assets/proj-restaurant-agent-dark.svg" width="49%" alt="Restaurant AI Agent — WhatsApp automation and LLM routing"></picture></a>
+  <a href="https://github.com/Asadjafri9/ai-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-voice-receptionist.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-voice-receptionist.svg"><img src="./assets/dark/proj-voice-receptionist.svg" width="412" height="168" alt="AI Voice Receptionist — 24/7 HVAC Vapi agent and admin dashboard"></picture></a>
+  &nbsp;
+  <a href="https://github.com/Asadjafri9/Restaurant-Ai-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/proj-restaurant-agent.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-restaurant-agent.svg"><img src="./assets/dark/proj-restaurant-agent.svg" width="412" height="168" alt="Restaurant AI Agent — WhatsApp automation and LLM routing"></picture></a>
 </p>
 
 <p align="center">
-  <sub>Live deployments: <a href="https://skillprep.tech">skillprep.tech</a> &nbsp;&middot;&nbsp; <a href="https://khatalens-virid.vercel.app">khatalens</a> &nbsp;&middot;&nbsp; <a href="https://ajaia-docs-au6.pages.dev">ajaia-docs</a></sub>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/live-label.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/live-label.svg"><img src="./assets/dark/live-label.svg" width="114" height="34" alt="Live URLs"></picture>
+  <a href="https://skillprep.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/live-skillprep.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/live-skillprep.svg"><img src="./assets/dark/live-skillprep.svg" width="168" height="34" alt="skillprep.tech"></picture></a>
+  <a href="https://khatalens-virid.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/live-khatalens.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/live-khatalens.svg"><img src="./assets/dark/live-khatalens.svg" width="164" height="34" alt="khatalens.app"></picture></a>
+  <a href="https://ajaia-docs-au6.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/live-ajaia.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/live-ajaia.svg"><img src="./assets/dark/live-ajaia.svg" width="172" height="34" alt="ajaia-docs.dev"></picture></a>
+  <a href="https://ai-voice-agent-eight-psi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/live-voice.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/live-voice.svg"><img src="./assets/dark/live-voice.svg" width="178" height="34" alt="voice-agent.app"></picture></a>
 </p>
 
 <br/>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-exp-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-exp-light.svg?v=2">
-    <img src="./assets/sec-exp-dark.svg?v=2" width="880" alt="04 — Experience & Architecture">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-exp.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-exp.svg">
+    <img src="./assets/dark/sec-exp.svg" width="840" height="36" alt="04 — Experience and Architecture">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2">
-    <img src="./assets/stack-dark.svg?v=2" width="880" alt="Experience at Neospark Solutions and Core Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/experience.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/experience.svg">
+    <img src="./assets/dark/experience.svg" width="412" height="304" alt="Experience at Neospark Solutions">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/stack.svg">
+    <img src="./assets/dark/stack.svg" width="412" height="304" alt="Core Production Stack">
   </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <sub>Karachi, Pakistan &nbsp;&middot;&nbsp; <a href="https://asadjafri.me">asadjafri.me</a> &nbsp;&middot;&nbsp; <a href="mailto:s.asadjafri9@gmail.com">s.asadjafri9@gmail.com</a></sub>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer-status.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/footer-status.svg"><img src="./assets/dark/footer-status.svg" width="516" height="44" alt="Open to Backend and AI Engineering Roles · UTC+5"></picture>
+  <a href="https://asadjafri.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer-site.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/footer-site.svg"><img src="./assets/dark/footer-site.svg" width="122" height="44" alt="asadjafri.me"></picture></a>
+  <a href="https://linkedin.com/in/s-m-asadjafri"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer-linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/footer-linkedin.svg"><img src="./assets/dark/footer-linkedin.svg" width="96" height="44" alt="LinkedIn"></picture></a>
+  <a href="mailto:s.asadjafri9@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer-email.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/footer-email.svg"><img src="./assets/dark/footer-email.svg" width="76" height="44" alt="Email"></picture></a>
 </p>

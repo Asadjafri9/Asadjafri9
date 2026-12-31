@@ -1,0 +1,199 @@
+{
+  "username": "Asadjafri9",
+  "identity": {
+    "name": "Asad Jafri",
+    "role": "Software Engineer — Backend, Full-Stack & AI Systems",
+    "tagline": "Shipping voice agents, RAG pipelines, OCR workflows, and multi-tenant SaaS.",
+    "status": "BUILDING PRODUCTION AI",
+    "location": "KARACHI, PK · UTC+5",
+    "footerStatus": "OPEN TO BACKEND & AI ENGINEERING ROLES · UTC+5",
+    "kpis": [
+      { "label": "EXPERIENCE", "value": "1+ Year · Production", "accent": false },
+      { "label": "EDUCATION", "value": "BS CS · FAST NUCES", "accent": false },
+      { "label": "RECOGNITION", "value": "ICPC Asia Regional Bronze", "accent": false },
+      { "label": "ALGORITHMS", "value": "700+ DSA Solved", "accent": true }
+    ]
+  },
+  "ctas": [
+    { "id": "site", "label": "asadjafri.me", "url": "https://asadjafri.me", "width": 164, "primary": true },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/s-m-asadjafri", "width": 134, "primary": false },
+    { "id": "email", "label": "s.asadjafri9@gmail.com", "url": "mailto:s.asadjafri9@gmail.com", "width": 236, "primary": false },
+    { "id": "resume", "label": "Resume / CV", "url": "https://asadjafri.me/Asad_Jafri_Resume.pdf", "width": 152, "primary": false }
+  ],
+  "milestones": [
+    { "title": "ICPC Asia Regional 2026", "badge": "BRONZE MEDAL", "tier": "bronze" },
+    { "title": "IBA Pro Battle Vibe Coding", "badge": "1ST PLACE · 2026", "tier": "gold" },
+    { "title": "FAST Coder's Cup", "badge": "3× RUNNER-UP", "tier": "slate" },
+    { "title": "ACM FAST Karachi", "badge": "COMPETITIONS HEAD", "tier": "slate" }
+  ],
+  "flagships": [
+    {
+      "slug": "khatalens",
+      "repo": "KhataLens",
+      "idx": "01",
+      "title": "KhataLens",
+      "badge": "LIVE · OSS",
+      "kind": "live",
+      "url": "https://github.com/Asadjafri9/KhataLens",
+      "glyph": "ocr",
+      "hook": "Handwritten ledgers → structured data + RAG",
+      "line1": "Extracts entries from physical khata photos via Gemini OCR,",
+      "line2": "enabling English & Roman Urdu semantic queries over SQL.",
+      "tags": ["FastAPI", "React", "TypeScript", "PostgreSQL"]
+    },
+    {
+      "slug": "skillprep",
+      "repo": null,
+      "idx": "02",
+      "title": "SkillPrep",
+      "badge": "LIVE",
+      "kind": "live",
+      "url": "https://skillprep.tech",
+      "glyph": "waveform",
+      "hook": "Low-latency duplex voice interviews over WebSockets",
+      "line1": "Conducts real-time AI mock interviews with Gemini Live audio",
+      "line2": "streaming and structured performance diagnostics.",
+      "tags": ["Next.js", "FastAPI", "MongoDB", "WebSockets"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "keyspeak",
+      "repo": "KeySpeak",
+      "idx": "03",
+      "title": "KeySpeak",
+      "badge": "OPEN SOURCE",
+      "kind": "oss",
+      "url": "https://github.com/Asadjafri9/KeySpeak",
+      "line1": "100% local macOS menu bar speech-to-text app",
+      "line2": "powered by whisper.cpp (Metal) & Apple Speech.",
+      "tags": ["Swift", "whisper.cpp", "macOS"]
+    },
+    {
+      "slug": "ajaia-docs",
+      "repo": "ajaia-docs",
+      "idx": "04",
+      "title": "Ajaia Docs",
+      "badge": "LIVE · OSS",
+      "kind": "live",
+      "url": "https://github.com/Asadjafri9/ajaia-docs",
+      "line1": "Collaborative rich-text editor with WebSocket",
+      "line2": "presence, RBAC, and .docx / .md workflows.",
+      "tags": ["TypeScript", "TipTap", "PostgreSQL"]
+    },
+    {
+      "slug": "voice-receptionist",
+      "repo": "ai-voice-agent",
+      "idx": "05",
+      "title": "AI Voice Receptionist",
+      "badge": "LIVE · OSS",
+      "kind": "live",
+      "url": "https://github.com/Asadjafri9/ai-voice-agent",
+      "line1": "24/7 HVAC voice agent handling calls, zip checks,",
+      "line2": "bookings, and transcripts with admin analytics.",
+      "tags": ["Next.js", "FastAPI", "MongoDB", "Vapi"]
+    },
+    {
+      "slug": "restaurant-agent",
+      "repo": "Restaurant-Ai-agent",
+      "idx": "06",
+      "title": "Restaurant AI Agent",
+      "badge": "OPEN SOURCE",
+      "kind": "oss",
+      "url": "https://github.com/Asadjafri9/Restaurant-Ai-agent",
+      "line1": "Automated customer interaction and order agent",
+      "line2": "built for WhatsApp workflows and LLM routing.",
+      "tags": ["Python", "LLMs", "WhatsApp"]
+    }
+  ],
+  "liveDeployments": [
+    { "id": "skillprep", "label": "skillprep.tech", "url": "https://skillprep.tech", "width": 168 },
+    { "id": "khatalens", "label": "khatalens.app", "url": "https://khatalens-virid.vercel.app", "width": 164 },
+    { "id": "ajaia", "label": "ajaia-docs.dev", "url": "https://ajaia-docs-au6.pages.dev", "width": 172 },
+    { "id": "voice", "label": "voice-agent.app", "url": "https://ai-voice-agent-eight-psi.vercel.app", "width": 178 }
+  ],
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Neospark Solutions · Remote (AU)",
+      "period": "2026",
+      "line1": "Multi-tenant SaaS, Stripe/Xero billing, adaptive",
+      "line2": "exam-prep workflows & Chrome MV3 extensions.",
+      "impactMetric": "8h → <1h",
+      "impactLabel": "Automated tenant provisioning"
+    },
+    {
+      "role": "Software Development Intern",
+      "company": "Neospark Solutions · Remote (AU)",
+      "period": "2025 — 2026",
+      "line1": "Resumable AI document translation, page-aware",
+      "line2": "OCR pipelines, and SSE usage metering.",
+      "impactMetric": null,
+      "impactLabel": null
+    }
+  ],
+  "stack": [
+    {
+      "category": "BACKEND & SYSTEMS",
+      "items": [
+        { "label": "Python", "icon": "python" },
+        { "label": "FastAPI", "icon": "fastapi" },
+        { "label": "Flask", "icon": null },
+        { "label": "WebSockets", "icon": null }
+      ]
+    },
+    {
+      "category": "AI & VOICE AGENTS",
+      "items": [
+        { "label": "Voice AI (Vapi)", "icon": null },
+        { "label": "AI Agents", "icon": null },
+        { "label": "MCP", "icon": null },
+        { "label": "RAG / OCR", "icon": null }
+      ]
+    },
+    {
+      "category": "FRONTEND & NATIVE",
+      "items": [
+        { "label": "TypeScript", "icon": "typescript" },
+        { "label": "Next.js", "icon": "nextjs" },
+        { "label": "React", "icon": "react" },
+        { "label": "Swift", "icon": "swift" }
+      ]
+    },
+    {
+      "category": "DATA & INFRASTRUCTURE",
+      "items": [
+        { "label": "PostgreSQL", "icon": "postgresql" },
+        { "label": "Redis", "icon": "redis" },
+        { "label": "Docker", "icon": "docker" },
+        { "label": "MongoDB", "icon": null }
+      ]
+    }
+  ],
+  "footerLinks": [
+    { "id": "site", "label": "asadjafri.me", "url": "https://asadjafri.me" },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/s-m-asadjafri" },
+    { "id": "email", "label": "Email", "url": "mailto:s.asadjafri9@gmail.com" }
+  ],
+  "fallbackMetrics": {
+    "contributions": 1420,
+    "commits": 1373,
+    "repos": 43,
+    "stars": 3,
+    "repoStars": {
+      "KeySpeak": 2,
+      "KhataLens": 0,
+      "ajaia-docs": 0,
+      "ai-voice-agent": 0,
+      "Restaurant-Ai-agent": 0
+    },
+    "startLabel": "JAN 26",
+    "endLabel": "DEC 26",
+    "weekly": [
+      8, 14, 10, 8, 15, 11, 10, 13, 0, 0, 7, 6, 9,
+      14, 24, 29, 7, 10, 6, 9, 17, 7, 34, 20, 25, 19,
+      27, 29, 28, 91, 29, 77, 62, 9, 7, 67, 8, 9, 8,
+      10, 21, 0, 7, 7, 0, 13, 8, 0, 56, 7, 10, 10
+    ]
+  }
+}

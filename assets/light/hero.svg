@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 286" width="840" height="286" role="img" aria-label="Asad Jafri — Software Engineer — Backend, Full-Stack &amp; AI Systems">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .num { font-variant-numeric: tabular-nums; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.86); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(0.85); }
+      100% { opacity: 0; transform: scale(1.9); }
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.15); opacity: 0.45; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
+    .bar-anim { transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }
+    .signal-flow { animation: dashFlow 3s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .bar-anim, .signal-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="spec-hero-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-hero-light">
+      <rect x="0.5" y="0.5" width="839" height="285" rx="14" />
+    </clipPath>
+    <pattern id="dot-pat-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#0D1117" fill-opacity="0.12" />
+    </pattern>
+    <radialGradient id="dot-mask-grad-light" cx="78%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="dot-mask-light">
+      <rect width="840" height="286" fill="url(#dot-mask-grad-light)" />
+    </mask>
+    <radialGradient id="aj-mesh-light" cx="90%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#4D7C0F" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#0369A1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F6F8FA" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="285" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="1.5" y="1.5" width="837" height="283" rx="13" fill="none" stroke="url(#spec-hero-light)" stroke-width="1" />
+  <g clip-path="url(#clip-hero-light)">
+    <rect width="840" height="286" fill="url(#dot-pat-light)" mask="url(#dot-mask-light)" />
+    <rect width="840" height="286" fill="url(#aj-mesh-light)" />
+    <rect x="0" y="0" width="840" height="2.5" fill="#4D7C0F" fill-opacity="0.88" />
+
+    <!-- Status Pill + Location -->
+    <g transform="translate(24, 24)">
+      <rect x="0" y="0" width="220" height="28" rx="14" fill="#4D7C0F" fill-opacity="0.10" stroke="#4D7C0F" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#4D7C0F" fill-opacity="0.35" class="pulse-ring" />
+      <circle cx="16" cy="14" r="3.5" fill="#4D7C0F" class="pulse-dot" />
+      <text x="29" y="18" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#4D7C0F">BUILDING PRODUCTION AI</text>
+      <text x="236" y="18" class="mono" font-size="11.5" letter-spacing="1.0" fill="#57606A">KARACHI, PK · UTC+5</text>
+    </g>
+
+    <!-- Precision [AJ] Vector Emblem with Corner Reticles -->
+    <g transform="translate(734, 22)">
+      <rect x="0" y="0" width="82" height="44" rx="10" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+      <path d="M5 11 V5 H11 M71 5 H77 V11 M5 33 V39 H11 M71 39 H77 V33" fill="none" stroke="#4D7C0F" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" />
+      <g transform="translate(19, 10) scale(0.195)" fill="none" stroke="#4D7C0F" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 114 L56 12 L104 114" />
+        <path d="M26 78 H86" />
+        <path d="M150 12 H206" />
+        <path d="M186 12 V88 Q186 114 160 114 Q138 114 134 94" />
+      </g>
+    </g>
+
+    <!-- Editorial Title Lockup -->
+    <text x="24" y="116" class="sans" font-size="42" font-weight="800" letter-spacing="-1.3" fill="#0D1117">Asad Jafri</text>
+    <text x="24" y="149" class="sans" font-size="18.5" font-weight="500" letter-spacing="-0.2" fill="#334155">
+      Software Engineer <tspan fill="#57606A">—</tspan> Backend, Full-Stack &amp; AI Systems
+    </text>
+    <text x="24" y="180" class="sans" font-size="14" fill="#57606A">Shipping voice agents, RAG pipelines, OCR workflows, and multi-tenant SaaS.</text>
+
+    <line x1="24" y1="210" x2="816" y2="210" stroke="#DCE2E8" stroke-width="1" />
+    <text x="24" y="238" class="mono" font-size="11.5" letter-spacing="1.1" fill="#57606A">EXPERIENCE</text><text x="24" y="259" class="sans num" font-size="13.5" font-weight="650" fill="#0D1117">1+ Year · Production</text><line x1="196" y1="224" x2="196" y2="262" stroke="#DCE2E8" stroke-width="1" /><text x="214" y="238" class="mono" font-size="11.5" letter-spacing="1.1" fill="#57606A">EDUCATION</text><text x="214" y="259" class="sans num" font-size="13.5" font-weight="650" fill="#0D1117">BS CS · FAST NUCES</text><line x1="394" y1="224" x2="394" y2="262" stroke="#DCE2E8" stroke-width="1" /><text x="412" y="238" class="mono" font-size="11.5" letter-spacing="1.1" fill="#57606A">RECOGNITION</text><text x="412" y="259" class="sans num" font-size="13.5" font-weight="650" fill="#0D1117">ICPC Asia Regional Bronze</text><line x1="632" y1="224" x2="632" y2="262" stroke="#DCE2E8" stroke-width="1" /><text x="650" y="238" class="mono" font-size="11.5" letter-spacing="1.1" fill="#57606A">ALGORITHMS</text><text x="650" y="259" class="sans num" font-size="13.5" font-weight="650" fill="#4D7C0F">700+ DSA Solved</text>
+  </g>
+</svg>

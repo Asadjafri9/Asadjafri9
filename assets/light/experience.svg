@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 304" width="412" height="304" role="img" aria-label="Experience — Neospark Solutions">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .num { font-variant-numeric: tabular-nums; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.86); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(0.85); }
+      100% { opacity: 0; transform: scale(1.9); }
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.15); opacity: 0.45; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
+    .bar-anim { transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }
+    .signal-flow { animation: dashFlow 3s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .bar-anim, .signal-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="spec-exp-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-exp-light">
+      <rect x="0.5" y="0.5" width="411" height="303" rx="14" />
+    </clipPath>
+
+  </defs>
+  <rect x="0.5" y="0.5" width="411" height="303" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="1.5" y="1.5" width="409" height="301" rx="13" fill="none" stroke="url(#spec-exp-light)" stroke-width="1" />
+  <text x="24" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#57606A">EXPERIENCE</text>
+  <text x="388" y="34" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#334155">1+ YR PRODUCTION</text>
+
+  <!-- Animated Past Timeline Connector -->
+  <line x1="30" y1="73" x2="30" y2="213" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" class="signal-flow" />
+
+  <!-- Past Role 1 (Hollow Slate Node) -->
+  <circle cx="30" cy="68" r="4.5" fill="#F6F8FA" stroke="#64748B" stroke-width="2" />
+  <text x="46" y="72" class="sans" font-size="14.5" font-weight="700" fill="#0D1117">Software Developer</text>
+  <text x="388" y="72" text-anchor="end" class="mono" font-size="11.5" fill="#57606A">2026</text>
+  <text x="46" y="92" class="sans" font-size="12.5" font-weight="500" fill="#334155">Neospark Solutions · Remote (AU)</text>
+  <text x="46" y="114" class="sans" font-size="12.5" fill="#57606A">Multi-tenant SaaS, Stripe/Xero billing, adaptive</text>
+  <text x="46" y="132" class="sans" font-size="12.5" fill="#57606A">exam-prep workflows &amp; Chrome MV3 extensions.</text>
+
+  <!-- Quantified Impact Chip -->
+  <rect x="46" y="144" width="328" height="28" rx="7" fill="#4D7C0F" fill-opacity="0.10" stroke="#4D7C0F" stroke-opacity="0.35" stroke-width="1" />
+  <text x="58" y="162" class="mono" font-size="11.5" font-weight="700" fill="#4D7C0F">8h → &lt;1h</text>
+  <text x="122" y="162" class="sans" font-size="12" fill="#334155">Automated tenant provisioning</text>
+
+  <line x1="46" y1="188" x2="388" y2="188" stroke="#DCE2E8" stroke-width="1" />
+
+  <!-- Past Role 2 (Hollow Slate Node) -->
+  <circle cx="30" cy="216" r="4.5" fill="#F6F8FA" stroke="#64748B" stroke-width="2" />
+  <text x="46" y="220" class="sans" font-size="14.5" font-weight="700" fill="#0D1117">Software Development Intern</text>
+  <text x="388" y="220" text-anchor="end" class="mono" font-size="11.5" fill="#57606A">2025 — 2026</text>
+  <text x="46" y="240" class="sans" font-size="12.5" font-weight="500" fill="#334155">Neospark Solutions · Remote (AU)</text>
+  <text x="46" y="262" class="sans" font-size="12.5" fill="#57606A">Resumable AI document translation, page-aware</text>
+  <text x="46" y="280" class="sans" font-size="12.5" fill="#57606A">OCR pipelines, and SSE usage metering.</text>
+</svg>

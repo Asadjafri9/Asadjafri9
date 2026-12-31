@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 220" width="412" height="220" role="img" aria-label="SkillPrep — Low-latency duplex voice interviews over WebSockets">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .num { font-variant-numeric: tabular-nums; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.86); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(0.85); }
+      100% { opacity: 0; transform: scale(1.9); }
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.15); opacity: 0.45; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
+    .bar-anim { transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }
+    .signal-flow { animation: dashFlow 3s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .bar-anim, .signal-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="spec-flag-skillprep-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-flag-skillprep-light">
+      <rect x="0.5" y="0.5" width="411" height="219" rx="14" />
+    </clipPath>
+
+  </defs>
+  <rect x="0.5" y="0.5" width="411" height="219" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="1.5" y="1.5" width="409" height="217" rx="13" fill="none" stroke="url(#spec-flag-skillprep-light)" stroke-width="1" />
+  <text x="24" y="32" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.0" fill="#57606A">02</text>
+  
+  <rect x="301" y="16" width="65" height="24" rx="12" fill="#047857" fill-opacity="0.10" stroke="#047857" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="315" cy="28" r="3.2" fill="#047857" class="pulse-dot" />
+  <text x="344.5" y="32" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#047857">LIVE</text>
+  <text x="388" y="33" text-anchor="end" class="sans" font-size="15" font-weight="600" fill="#57606A">↗</text>
+
+  <g transform="translate(332, 46)">
+    <rect x="0" y="0" width="56" height="40" rx="9" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+    <rect x="13" y="17" width="3.5" height="8" rx="1.7" fill="#57606A" />
+    <rect x="20" y="11" width="3.5" height="19" rx="1.7" fill="#047857" />
+    <rect x="27" y="7" width="3.5" height="26" rx="1.7" fill="#4D7C0F" />
+    <rect x="34" y="12" width="3.5" height="17" rx="1.7" fill="#047857" />
+    <rect x="41" y="16" width="3.5" height="9" rx="1.7" fill="#57606A" />
+  </g>
+  <text x="24" y="74" class="sans" font-size="21" font-weight="750" letter-spacing="-0.4" fill="#0D1117">SkillPrep</text>
+  <text x="24" y="106" class="mono" font-size="11.5" font-weight="600" fill="#4D7C0F">Low-latency duplex voice interviews over WebSockets</text>
+
+  <text x="24" y="132" class="sans" font-size="12.5" fill="#334155">Conducts real-time AI mock interviews with Gemini Live audio</text>
+  <text x="24" y="150" class="sans" font-size="12.5" fill="#334155">streaming and structured performance diagnostics.</text>
+
+  <rect x="24" y="174" width="70" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="59.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">Next.js</text>
+  <rect x="101" y="174" width="70" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="136.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">FastAPI</text>
+  <rect x="178" y="174" width="70" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="213.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">MongoDB</text>
+  <rect x="255" y="174" width="92" height="24" rx="6" fill="#EAEFF4" stroke="#D0D7DE" stroke-width="1" />
+  <text x="301.0" y="190" text-anchor="middle" class="mono" font-size="11.5" fill="#334155">WebSockets</text>
+</svg>

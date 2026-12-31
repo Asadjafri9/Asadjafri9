@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 242" width="346" height="242" role="img" aria-label="02 — Milestones and Impact">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .num { font-variant-numeric: tabular-nums; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.86); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(0.85); }
+      100% { opacity: 0; transform: scale(1.9); }
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.15); opacity: 0.45; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
+    .bar-anim { transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }
+    .signal-flow { animation: dashFlow 3s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .bar-anim, .signal-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="spec-mile-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-mile-light">
+      <rect x="0.5" y="0.5" width="345" height="241" rx="14" />
+    </clipPath>
+
+  </defs>
+  <rect x="0.5" y="0.5" width="345" height="241" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="1.5" y="1.5" width="343" height="239" rx="13" fill="none" stroke="url(#spec-mile-light)" stroke-width="1" />
+  <text x="24" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#57606A">02 — MILESTONES &amp; IMPACT</text>
+  <circle cx="28" cy="64" r="3.2" fill="#B45309" />
+  <text x="40" y="68" class="sans" font-size="13" font-weight="600" fill="#0D1117">ICPC Asia Regional</text>
+  <rect x="257" y="52" width="65" height="24" rx="12" fill="#D97706" fill-opacity="0.12" stroke="#B45309" stroke-opacity="0.35" stroke-width="1" />
+  <text x="289.5" y="68" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#B45309">BRONZE</text>
+  <line x1="24" y1="86" x2="322" y2="86" stroke="#DCE2E8" stroke-width="1" />
+  <circle cx="28" cy="108" r="3.2" fill="#A16207" />
+  <text x="40" y="112" class="sans" font-size="13" font-weight="600" fill="#0D1117">IBA Vibe Coding &#x27;26</text>
+  <rect x="228" y="96" width="94" height="24" rx="12" fill="#CA8A04" fill-opacity="0.12" stroke="#CA8A04" stroke-opacity="0.35" stroke-width="1" />
+  <text x="275.0" y="112" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#A16207">1ST · 2026</text>
+  <line x1="24" y1="130" x2="322" y2="130" stroke="#DCE2E8" stroke-width="1" />
+  <circle cx="28" cy="152" r="3.2" fill="#57606A" />
+  <text x="40" y="156" class="sans" font-size="13" font-weight="600" fill="#0D1117">FAST Coder&#x27;s Cup</text>
+  <rect x="257" y="140" width="65" height="24" rx="12" fill="#64748B" fill-opacity="0.10" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1" />
+  <text x="289.5" y="156" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#334155">3× 2ND</text>
+  <line x1="24" y1="174" x2="322" y2="174" stroke="#DCE2E8" stroke-width="1" />
+  <circle cx="28" cy="196" r="3.2" fill="#57606A" />
+  <text x="40" y="200" class="sans" font-size="13" font-weight="600" fill="#0D1117">ACM FAST Karachi</text>
+  <rect x="235" y="184" width="87" height="24" rx="12" fill="#64748B" fill-opacity="0.10" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1" />
+  <text x="278.5" y="200" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#334155">TECH HEAD</text>
+</svg>
