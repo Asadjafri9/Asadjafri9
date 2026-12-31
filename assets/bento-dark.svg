@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="GitHub Activity and Milestones">
+  <!-- Left Card: GitHub Cadence -->
+  <g>
+    <rect x="0.5" y="0.5" width="432" height="217" rx="14" fill="#0B0C0E" stroke="#23262C" stroke-width="1" />
+    <text x="26" y="34" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.5" fill="#75756E">01 — GITHUB CADENCE (12M)</text>
+    <text x="406" y="34" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1" fill="#CFFF4D">52W PULSE</text>
+
+    <!-- Primary Metrics Row -->
+    <g transform="translate(26, 68)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.8" fill="#F4F4EF">1,415</text>
+      <text x="0" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#75756E">Contributions</text>
+
+      <text x="142" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.8" fill="#F4F4EF">1,368</text>
+      <text x="142" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#75756E">Commits</text>
+
+      <text x="278" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.8" fill="#F4F4EF">43</text>
+      <text x="278" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#75756E">Repositories</text>
+    </g>
+
+    <!-- 52-Week Contribution Sparkline -->
+    <g transform="translate(26, 128)">
+      <rect x="0.0" y="38" width="4.8" height="8" rx="1.8" fill="#3A4E17" />
+        <rect x="7.4" y="32" width="4.8" height="14" rx="1.8" fill="#3A4E17" />
+        <rect x="14.7" y="36" width="4.8" height="10" rx="1.8" fill="#3A4E17" />
+        <rect x="22.1" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="29.4" y="32" width="4.8" height="14" rx="1.8" fill="#3A4E17" />
+        <rect x="36.8" y="36" width="4.8" height="10" rx="1.8" fill="#3A4E17" />
+        <rect x="44.1" y="37" width="4.8" height="9" rx="1.8" fill="#3A4E17" />
+        <rect x="51.5" y="37" width="4.8" height="9" rx="1.8" fill="#3A4E17" />
+        <rect x="58.9" y="34" width="4.8" height="12" rx="1.8" fill="#3A4E17" />
+        <rect x="66.2" y="42" width="4.8" height="4" rx="1.8" fill="#1B1E23" />
+        <rect x="73.6" y="42" width="4.8" height="4" rx="1.8" fill="#1B1E23" />
+        <rect x="80.9" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="88.3" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="95.6" y="37" width="4.8" height="9" rx="1.8" fill="#3A4E17" />
+        <rect x="103.0" y="33" width="4.8" height="13" rx="1.8" fill="#3A4E17" />
+        <rect x="110.4" y="25" width="4.8" height="21" rx="1.8" fill="#6E9921" />
+        <rect x="117.7" y="23" width="4.8" height="23" rx="1.8" fill="#6E9921" />
+        <rect x="125.1" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="132.4" y="36" width="4.8" height="10" rx="1.8" fill="#3A4E17" />
+        <rect x="139.8" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="147.1" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="154.5" y="31" width="4.8" height="15" rx="1.8" fill="#3A4E17" />
+        <rect x="161.9" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="169.2" y="20" width="4.8" height="26" rx="1.8" fill="#6E9921" />
+        <rect x="176.6" y="29" width="4.8" height="17" rx="1.8" fill="#6E9921" />
+        <rect x="183.9" y="25" width="4.8" height="21" rx="1.8" fill="#6E9921" />
+        <rect x="191.3" y="30" width="4.8" height="16" rx="1.8" fill="#3A4E17" />
+        <rect x="198.6" y="24" width="4.8" height="22" rx="1.8" fill="#6E9921" />
+        <rect x="206.0" y="23" width="4.8" height="23" rx="1.8" fill="#6E9921" />
+        <rect x="213.3" y="23" width="4.8" height="23" rx="1.8" fill="#6E9921" />
+        <rect x="220.7" y="0" width="4.8" height="46" rx="1.8" fill="#CFFF4D" />
+        <rect x="228.1" y="23" width="4.8" height="23" rx="1.8" fill="#6E9921" />
+        <rect x="235.4" y="3" width="4.8" height="43" rx="1.8" fill="#CFFF4D" />
+        <rect x="242.8" y="9" width="4.8" height="37" rx="1.8" fill="#A8DC33" />
+        <rect x="250.1" y="34" width="4.8" height="12" rx="1.8" fill="#3A4E17" />
+        <rect x="257.5" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="264.8" y="6" width="4.8" height="40" rx="1.8" fill="#CFFF4D" />
+        <rect x="272.2" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="279.6" y="38" width="4.8" height="8" rx="1.8" fill="#3A4E17" />
+        <rect x="286.9" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="294.3" y="38" width="4.8" height="8" rx="1.8" fill="#3A4E17" />
+        <rect x="301.6" y="27" width="4.8" height="19" rx="1.8" fill="#6E9921" />
+        <rect x="309.0" y="42" width="4.8" height="4" rx="1.8" fill="#1B1E23" />
+        <rect x="316.3" y="38" width="4.8" height="8" rx="1.8" fill="#3A4E17" />
+        <rect x="323.7" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="331.1" y="42" width="4.8" height="4" rx="1.8" fill="#1B1E23" />
+        <rect x="338.4" y="35" width="4.8" height="11" rx="1.8" fill="#3A4E17" />
+        <rect x="345.8" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="353.1" y="42" width="4.8" height="4" rx="1.8" fill="#1B1E23" />
+        <rect x="360.5" y="11" width="4.8" height="35" rx="1.8" fill="#A8DC33" />
+        <rect x="367.8" y="39" width="4.8" height="7" rx="1.8" fill="#3A4E17" />
+        <rect x="375.2" y="37" width="4.8" height="9" rx="1.8" fill="#3A4E17" />
+    </g>
+    <line x1="26" y1="178" x2="406" y2="178" stroke="#1D2025" stroke-width="1" />
+
+    <text x="26" y="196" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#75756E">JAN 26</text>
+    <text x="216" y="196" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#75756E">WEEKLY CONTRIBUTION DENSITY</text>
+    <text x="406" y="196" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#75756E">DEC 26</text>
+  </g>
+
+  <!-- Right Card: Milestones & Focus -->
+  <g transform="translate(447, 0)">
+    <rect x="0.5" y="0.5" width="432" height="217" rx="14" fill="#0B0C0E" stroke="#23262C" stroke-width="1" />
+    <text x="26" y="34" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.5" fill="#75756E">02 — MILESTONES &amp; IMPACT</text>
+
+    <g transform="translate(26, 62)">
+      <circle cx="4" cy="4" r="3" fill="#CFFF4D" />
+      <text x="18" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4EF">ICPC Asia Regional 2026</text>
+      <text x="380" y="8" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#CFFF4D">BRONZE MEDAL</text>
+      <line x1="0" y1="22" x2="380" y2="22" stroke="#1D2025" stroke-width="1" />
+
+      <circle cx="4" cy="42" r="3" fill="#CFFF4D" />
+      <text x="18" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4EF">IBA Pro Battle Vibe Coding</text>
+      <text x="380" y="46" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#B0B0A8">1ST PLACE · 2026</text>
+      <line x1="0" y1="60" x2="380" y2="60" stroke="#1D2025" stroke-width="1" />
+
+      <circle cx="4" cy="80" r="3" fill="#B0B0A8" />
+      <text x="18" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4EF">FAST Coder's Cup</text>
+      <text x="380" y="84" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#75756E">3× RUNNER-UP</text>
+      <line x1="0" y1="98" x2="380" y2="98" stroke="#1D2025" stroke-width="1" />
+
+      <circle cx="4" cy="118" r="3" fill="#B0B0A8" />
+      <text x="18" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4EF">ACM FAST Karachi</text>
+      <text x="380" y="122" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#75756E">COMPETITIONS HEAD</text>
+    </g>
+  </g>
+</svg>

@@ -1,117 +1,61 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="880" alt="Asad Jafri — Software Engineer building backend, full-stack, and AI systems">
+  </picture>
 
-<!-- Terminal Window -->
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=45&lines=$+whoami" alt="whoami" />
+  <br/>
+  <br/>
 
-<br/>
-
-<table>
-  <tr>
-    <td>
-
-```text
-$ ./profile.sh --init
-
-┌─────────────────────────────────────────────────┐
-│  Syed Asad Jafri                                 │
-│  Software Engineer — Backend & AI Automation     │
-│  Karachi, Pakistan                              │
-│  s.asadjafri9@gmail.com                       │
-└─────────────────────────────────────────────────┘
-```
-
-</td>
-  </tr>
-</table>
-
+  <a href="https://asadjafri.me"><strong>asadjafri.me</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/s-m-asadjafri"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="mailto:s.asadjafri9@gmail.com"><strong>s.asadjafri9@gmail.com</strong></a>
 </div>
 
 <br/>
 
-```text
-$ cat stack.json
-```
+I build **backend, full-stack, and AI systems** that run in production — from real-time voice agents, OCR pipelines, and RAG workflows to multi-tenant SaaS. Currently a Software Developer at [**Neospark Solutions**](https://neospark.com.au/) and studying BS Computer Science at **FAST NUCES, Karachi**.
+
+<br/>
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg">
+    <img src="./assets/bento-dark.svg" width="880" alt="GitHub activity cadence and engineering milestones">
+  </picture>
 </div>
 
 <br/>
 
-```text
-$ ls -la projects/
-```
+### Selected Work
 
-| | Project | Description | Stack |
-|:-:|---------|-------------|:-----:|
-| `>` | [**EventHub**](https://github.com/Asadjafri9/EventHub) | Event management platform with QR check-in & analytics | `Python` `Flask` |
-| `>` | [**Restaurant AI Agent**](https://github.com/Asadjafri9/Restaurant-Ai-agent) | AI automation agent for WhatsApp customer interactions | `Python` `LLM` |
-| `>` | [**AI Dispatch Dashboard**](https://github.com/Asadjafri9/ai-dispatch-dash) | Real-time dispatch with intelligent routing | `Python` `FastAPI` |
-| `>` | [**ChainPass**](https://github.com/Asadjafri9/Chain-Pass-Psl-) | Blockchain ticketing platform for fraud-free events | `JS` `Blockchain` |
-| `>` | [**KhataLens**](https://github.com/Asadjafri9/KhataLens) | Digital ledger app for small business accounting | `TS` `React` |
-| `>` | [**SyncScript**](https://github.com/Asadjafri9/SyncScript) | Multi-user collaboration with real-time sync | `TS` `Node.js` |
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| [**KeySpeak**](https://github.com/Asadjafri9/KeySpeak) | Free, 100% local macOS menu bar speech-to-text app powered by `whisper.cpp` (Metal GPU) & Apple Speech | `Swift` `whisper.cpp` `macOS` |
+| [**KhataLens**](https://github.com/Asadjafri9/KhataLens) &middot; [Live](https://khatalens-virid.vercel.app) | AI ledger platform turning handwritten records into structured data via Gemini OCR & bilingual RAG | `FastAPI` `React` `TypeScript` `PostgreSQL` |
+| [**SkillPrep**](https://skillprep.tech) | Real-time AI voice interview practice powered by Gemini Live over WebSockets with performance feedback | `Next.js` `FastAPI` `MongoDB` `WebSockets` |
+| [**Ajaia Docs**](https://github.com/Asadjafri9/ajaia-docs) &middot; [Live](https://ajaia-docs-au6.pages.dev) | Collaborative rich-text document editor with WebSocket presence, RBAC, and `.docx`/`.md` workflows | `TypeScript` `TipTap` `FastAPI` `PostgreSQL` |
+| [**Prime Agent**](https://github.com/Asadjafri9/prime-agent) | Self-improving RLM agent harness for coding workflows and long-running autonomous tasks | `TypeScript` `AI Agents` |
+| [**AI Voice &amp; WhatsApp Agents**](https://github.com/Asadjafri9/Restaurant-Ai-agent) &middot; [Demo](https://www.youtube.com/watch?v=C-Yv8FLzbME) | 24/7 voice receptionists and customer-order automation with booking, routing, and transcript pipelines | `Python` `Vapi` `LLMs` |
 
 <br/>
 
-```text
-$ git log --oneline --graph
-```
+### Core Stack
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asadjafri9&theme=github_dark" width="95%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Asadjafri9&theme=github-dark&hide_border=true" width="95%" />
-
-</div>
+| Area | Technologies |
+| :--- | :--- |
+| **Backend &amp; Systems** | `Python` `FastAPI` `Flask` `REST APIs` `WebSockets` `SSE` `Multi-Tenant SaaS` |
+| **AI &amp; Automation** | `AI Agents` `Voice Agents (Vapi)` `MCP` `RAG` `OCR` `OpenAI` `Anthropic` `Gemini` |
+| **Frontend &amp; Native** | `TypeScript` `React` `Next.js` `Dart` `Flutter` `Swift` |
+| **Data &amp; Cloud** | `PostgreSQL` `MongoDB` `Redis` `Docker` `Railway` `Azure Blob Storage` |
+| **Languages &amp; Tooling** | `Python` `C++` `TypeScript` `SQL` `Stripe` `Git` |
 
 <br/>
 
 <div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asadjafri9&theme=github_dark" width="47%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Asadjafri9&theme=github_dark" width="47%" />
-
-</div>
-
-<br/>
-
-```text
-$ ./connect.sh
-```
-
-<div align="center">
-
-<a href="https://linkedin.com/in/syed-asad-jafri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:asadjaffri79315@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://Asadjafri9.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Asadjafri9&label=Profile+Views&color=58A6FF&style=flat-square" />
-
-<br/>
-
-`$ exit`
-<br/>
-`Session closed.`
+  <sub>Karachi, Pakistan &nbsp;&middot;&nbsp; <a href="https://asadjafri.me">asadjafri.me</a> &nbsp;&middot;&nbsp; <a href="mailto:s.asadjafri9@gmail.com">s.asadjafri9@gmail.com</a></sub>
 </div>
