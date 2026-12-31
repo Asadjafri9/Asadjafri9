@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=C-Yv8FLzbME"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-voice-receptionist-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-voice-receptionist-light.svg"><img src="./assets/proj-voice-receptionist-dark.svg" width="49%" alt="AI Voice Receptionist — 24/7 Vapi receptionist and admin dashboard"></picture></a>
+  <a href="https://github.com/Asadjafri9/ai-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-voice-receptionist-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-voice-receptionist-light.svg?v=2"><img src="./assets/proj-voice-receptionist-dark.svg?v=2" width="49%" alt="AI Voice Receptionist — 24/7 Vapi receptionist and admin dashboard"></picture></a>
   <a href="https://github.com/Asadjafri9/Restaurant-Ai-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-restaurant-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-restaurant-agent-light.svg"><img src="./assets/proj-restaurant-agent-dark.svg" width="49%" alt="Restaurant AI Agent — WhatsApp automation and LLM routing"></picture></a>
 </p>
 
