@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 34" width="112" height="34" role="img" aria-label="LinkedIn">
+  <rect x="0.5" y="0.5" width="111" height="33" rx="17" fill="#111316" stroke="#23262C" stroke-width="1" />
+  <text x="16" y="21" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#F4F4EF">LinkedIn</text>
+  <text x="96" y="21" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#75756E">↗</text>
+</svg>

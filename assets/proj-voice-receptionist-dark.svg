@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 168" width="432" height="168" role="img" aria-label="AI Voice Receptionist">
+  <rect x="0.5" y="0.5" width="431" height="167" rx="14" fill="#0B0C0E" stroke="#23262C" stroke-width="1" />
+
+  <!-- Top Row: Index + Badge + Arrow -->
+  <text x="24" y="30" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#75756E">05</text>
+  <rect x="324" y="15" width="56" height="21" rx="10.5" fill="#15181C" stroke="#262A31" stroke-width="1" />
+  <text x="352.0" y="29" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#75756E">DEMO</text>
+  <text x="408" y="30" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#75756E">↗</text>
+
+  <!-- Title & Description -->
+  <text x="24" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="750" letter-spacing="-0.4" fill="#F4F4EF">AI Voice Receptionist</text>
+  <text x="24" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#B0B0A8">24/7 voice agent handling calls, zip validation,</text>
+  <text x="24" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#B0B0A8">bookings, and transcripts with admin analytics.</text>
+
+  <!-- Stack Pills -->
+  <g>
+    <rect x="24" y="124" width="46" height="21" rx="6" fill="#15181C" stroke="#262A31" stroke-width="1" />
+    <text x="47.0" y="138" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B0B0A8">Vapi</text>
+    <rect x="77" y="124" width="73" height="21" rx="6" fill="#15181C" stroke="#262A31" stroke-width="1" />
+    <text x="113.5" y="138" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B0B0A8">Voice AI</text>
+    <rect x="157" y="124" width="87" height="21" rx="6" fill="#15181C" stroke="#262A31" stroke-width="1" />
+    <text x="200.5" y="138" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B0B0A8">Scheduling</text>
+    <rect x="251" y="124" width="80" height="21" rx="6" fill="#15181C" stroke="#262A31" stroke-width="1" />
+    <text x="291.0" y="138" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#B0B0A8">Dashboard</text>
+  </g>
+</svg>
