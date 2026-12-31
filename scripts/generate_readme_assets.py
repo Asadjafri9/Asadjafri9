@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile dual-theme (dark & light) modular Bento SVG assets for Asad Jafri's GitHub Profile."""
+"""Compile dual-theme (dark & light) monochrome Bento SVG assets for Asad Jafri's GitHub Profile."""
 
 from __future__ import annotations
 
@@ -179,7 +179,7 @@ def card_shell(uid: str, w: int, h: int, t: dict, specular_id: str, extra_defs: 
     return f"""  <defs>
     <linearGradient id="{specular_id}" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="{t['specular']}" stop-opacity="{t['specularOpacity']}" />
-      <stop offset="22%" stop-color="{t['specular']}" stop-opacity="0" />
+      <stop offset="20%" stop-color="{t['specular']}" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clip-{uid}">
       <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" />
@@ -197,10 +197,10 @@ def shared_styles(typo: dict) -> str:
     .num {{ font-variant-numeric: tabular-nums; }}
     @keyframes pulseDot {{
       0%, 100% {{ opacity: 1; transform: scale(1); }}
-      50% {{ opacity: 0.42; transform: scale(0.86); }}
+      50% {{ opacity: 0.45; transform: scale(0.86); }}
     }}
     @keyframes pulseRing {{
-      0% {{ opacity: 0.55; transform: scale(0.85); }}
+      0% {{ opacity: 0.45; transform: scale(0.85); }}
       100% {{ opacity: 0; transform: scale(1.9); }}
     }}
     @keyframes barGrow {{
@@ -210,42 +210,31 @@ def shared_styles(typo: dict) -> str:
     @keyframes dashFlow {{
       to {{ stroke-dashoffset: -24; }}
     }}
-    .pulse-dot {{ transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }}
-    .pulse-ring {{ transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }}
+    .pulse-dot {{ transform-box: fill-box; transform-origin: center; animation: pulseDot 2.6s ease-in-out infinite; }}
+    .pulse-ring {{ transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s ease-out infinite; }}
     .bar-anim {{ transform-box: fill-box; transform-origin: bottom; animation: barGrow 0.7s cubic-bezier(.16,1,.3,1) both; }}
-    .signal-flow {{ animation: dashFlow 3s linear infinite; }}
+    .signal-flow {{ animation: dashFlow 3.2s linear infinite; }}
     @media (prefers-reduced-motion: reduce) {{
       .pulse-dot, .pulse-ring, .bar-anim, .signal-flow {{ animation: none !important; }}
     }}
   </style>"""
 
 
-def render_badge(x_right: int, y_top: int, label: str, kind: str, t: dict, pulse: bool = False) -> tuple[str, int]:
-    dot_space = 14 if pulse else 0
+def render_badge(x_right: int, y_top: int, label: str, is_live: bool, t: dict) -> tuple[str, int]:
+    """Render unified monochrome pill badge; LIVE pills differ only by a 5px emerald dot."""
+    dot_space = 13 if is_live else 0
     w = max(62, round(len(label) * 7.2 + 22 + dot_space))
     x = x_right - w
-    if kind == "live":
-        fill, fop, stroke, sop, fg = t["liveSoft"], t["liveSoftOpacity"], t["liveBorder"], t["liveBorderOpacity"], t["live"]
-    elif kind == "oss":
-        fill, fop, stroke, sop, fg = t["ossSoft"], t["ossSoftOpacity"], t["ossBorder"], t["ossBorderOpacity"], t["oss"]
-    elif kind == "gold":
-        fill, fop, stroke, sop, fg = t["goldSoft"], t["goldSoftOpacity"], t["goldBorder"], t["goldBorderOpacity"], t["gold"]
-    elif kind == "bronze":
-        fill, fop, stroke, sop, fg = t["bronzeSoft"], t["bronzeSoftOpacity"], t["bronzeBorder"], t["bronzeBorderOpacity"], t["bronze"]
-    elif kind == "accent":
-        fill, fop, stroke, sop, fg = t["accentSoft"], t["accentSoftOpacity"], t["accentBorder"], t["accentBorderOpacity"], t["accent"]
-    else:
-        fill, fop, stroke, sop, fg = t["slateSoft"], t["slateSoftOpacity"], t["slateBorder"], "0.7", t["textSecondary"]
 
     dot_svg = ""
     text_x = x + w / 2
-    if pulse:
+    if is_live:
         dot_svg = f"""
-  <circle cx="{x + 14}" cy="{y_top + 12}" r="3.2" fill="{fg}" class="pulse-dot" />"""
-        text_x = x + 22 + (w - 22) / 2
+  <circle cx="{x + 13}" cy="{y_top + 12}" r="2.5" fill="{t['liveDot']}" class="pulse-dot" />"""
+        text_x = x + 21 + (w - 21) / 2
 
-    svg = f"""  <rect x="{x}" y="{y_top}" width="{w}" height="24" rx="12" fill="{fill}" fill-opacity="{fop}" stroke="{stroke}" stroke-opacity="{sop}" stroke-width="1" />{dot_svg}
-  <text x="{text_x:.1f}" y="{y_top + 16}" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="{fg}">{escape(label)}</text>"""
+    svg = f"""  <rect x="{x}" y="{y_top}" width="{w}" height="24" rx="12" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />{dot_svg}
+  <text x="{text_x:.1f}" y="{y_top + 16}" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="{t['pillText']}">{escape(label)}</text>"""
     return svg, x
 
 
@@ -263,9 +252,8 @@ def render_hero(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
     <mask id="dot-mask-{theme_name}">
       <rect width="840" height="286" fill="url(#dot-mask-grad-{theme_name})" />
     </mask>
-    <radialGradient id="aj-mesh-{theme_name}" cx="90%" cy="22%" r="42%">
-      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.16" />
-      <stop offset="50%" stop-color="{t['oss']}" stop-opacity="0.06" />
+    <radialGradient id="aj-mesh-{theme_name}" cx="90%" cy="22%" r="40%">
+      <stop offset="0%" stop-color="{t['meshSheen']}" stop-opacity="{t['meshOpacity']}" />
       <stop offset="100%" stop-color="{t['surface']}" stop-opacity="0" />
     </radialGradient>"""
 
@@ -290,21 +278,20 @@ def render_hero(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
   <g clip-path="url(#clip-hero-{theme_name})">
     <rect width="840" height="286" fill="url(#dot-pat-{theme_name})" mask="url(#dot-mask-{theme_name})" />
     <rect width="840" height="286" fill="url(#aj-mesh-{theme_name})" />
-    <rect x="0" y="0" width="840" height="2.5" fill="{t['accent']}" fill-opacity="0.88" />
 
-    <!-- Status Pill + Location -->
+    <!-- Monochrome Status Pill + Location -->
     <g transform="translate(24, 24)">
-      <rect x="0" y="0" width="{status_w}" height="28" rx="14" fill="{t['accentSoft']}" fill-opacity="{t['accentSoftOpacity']}" stroke="{t['accentBorder']}" stroke-opacity="{t['accentBorderOpacity']}" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="{t['accent']}" fill-opacity="0.35" class="pulse-ring" />
-      <circle cx="16" cy="14" r="3.5" fill="{t['accent']}" class="pulse-dot" />
-      <text x="29" y="18" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="{t['accent']}">{escape(ident['status'])}</text>
+      <rect x="0" y="0" width="{status_w}" height="28" rx="14" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />
+      <circle cx="15" cy="14" r="3.5" fill="{t['accent']}" fill-opacity="0.30" class="pulse-ring" />
+      <circle cx="15" cy="14" r="2.5" fill="{t['accent']}" class="pulse-dot" />
+      <text x="27" y="18" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="{t['pillText']}">{escape(ident['status'])}</text>
       <text x="{status_w + 16}" y="18" class="mono" font-size="11.5" letter-spacing="1.0" fill="{t['textMuted']}">{escape(ident['location'])}</text>
     </g>
 
     <!-- Precision [AJ] Vector Emblem with Corner Reticles -->
     <g transform="translate(734, 22)">
       <rect x="0" y="0" width="82" height="44" rx="10" fill="{t['nested']}" stroke="{t['border']}" stroke-width="1" />
-      <path d="M5 11 V5 H11 M71 5 H77 V11 M5 33 V39 H11 M71 39 H77 V33" fill="none" stroke="{t['accent']}" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" />
+      <path d="M5 11 V5 H11 M71 5 H77 V11 M5 33 V39 H11 M71 39 H77 V33" fill="none" stroke="{t['textMuted']}" stroke-width="1.2" stroke-linecap="round" />
       <g transform="translate(19, 10) scale(0.195)" fill="none" stroke="{t['accent']}" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M8 114 L56 12 L104 114" />
         <path d="M26 78 H86" />
@@ -330,15 +317,13 @@ def render_hero(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
 def render_cta_pill(theme_name: str, label: str, width: int, primary: bool, t: dict, typo: dict) -> str:
     h = 36
     if primary:
-        bg, bop, border, bdrop = t["accentSoft"], t["accentSoftOpacity"], t["accentBorder"], t["accentBorderOpacity"]
-        fg, arrow_fg = t["accent"], t["accent"]
+        bg, border, fg, arrow_fg = t["ctaPrimaryBg"], t["ctaPrimaryBg"], t["ctaPrimaryText"], t["ctaPrimaryText"]
     else:
-        bg, bop, border, bdrop = t["surface"], "1", t["border"], "1"
-        fg, arrow_fg = t["textPrimary"], t["textMuted"]
+        bg, border, fg, arrow_fg = t["nested"], t["pillBorder"], t["textPrimary"], t["textMuted"]
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" width="{width}" height="{h}" role="img" aria-label="{escape(label)}">
 {shared_styles(typo)}
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="18" fill="{bg}" fill-opacity="{bop}" stroke="{border}" stroke-opacity="{bdrop}" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="18" fill="{bg}" stroke="{border}" stroke-width="1" />
   <text x="16" y="22" class="mono" font-size="12" font-weight="600" fill="{fg}">{escape(label)}</text>
   <text x="{width - 16}" y="22" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="{arrow_fg}">↗</text>
 </svg>
@@ -348,7 +333,7 @@ def render_cta_pill(theme_name: str, label: str, width: int, primary: bool, t: d
 def render_section_header(theme_name: str, num: str, title: str, right: str, t: dict, typo: dict) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 36" width="840" height="36" role="img" aria-label="{escape(title)}">
 {shared_styles(typo)}
-  <circle cx="5" cy="18" r="3.2" fill="{t['accent']}" />
+  <circle cx="5" cy="18" r="2.8" fill="{t['accent']}" />
   <text x="18" y="22" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="{t['textPrimary']}">{escape(num)} — {escape(title)}</text>
   <text x="840" y="22" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.0" fill="{t['textMuted']}">{escape(right)}</text>
   <line x1="0" y1="35" x2="840" y2="35" stroke="{t['divider']}" stroke-width="1" />
@@ -360,11 +345,11 @@ def bar_color(val: int, max_val: int, t: dict) -> str:
     if val <= 0:
         return t["barEmpty"]
     r = val / max(max_val, 1)
-    if r < 0.22:
+    if r < 0.25:
         return t["barLow"]
-    if r < 0.48:
+    if r < 0.52:
         return t["barMid"]
-    if r < 0.78:
+    if r < 0.85:
         return t["barHigh"]
     return t["barPeak"]
 
@@ -388,20 +373,14 @@ def render_cadence(theme_name: str, t: dict, typo: dict, m: dict) -> str:
     max_w = max(weekly) if weekly else 1
     peak_idx = weekly.index(max_w)
 
-    # Chart bounding box: x=24..454 (width=430), y=126..184 (height=58)
     chart_x, chart_y, chart_w, chart_h = 24.0, 126.0, 430.0, 58.0
     bar_w = 5.4
     step = (chart_w - bar_w) / max(len(weekly) - 1, 1)
 
-    extra_defs = f"""    <linearGradient id="bar-grad-{theme_name}" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="1" />
-      <stop offset="100%" stop-color="{t['barMid']}" stop-opacity="0.75" />
-    </linearGradient>
-    <clipPath id="spark-clip-{theme_name}">
+    extra_defs = f"""    <clipPath id="spark-clip-{theme_name}">
       <rect x="{chart_x}" y="{chart_y - 12}" width="{chart_w}" height="{chart_h + 14}" />
     </clipPath>"""
 
-    # Horizontal baseline gridlines
     grid_svg = []
     for frac in (0.25, 0.55, 1.0):
         gy = chart_y + chart_h * (1.0 - frac)
@@ -409,18 +388,14 @@ def render_cadence(theme_name: str, t: dict, typo: dict, m: dict) -> str:
             f'<line x1="{chart_x}" y1="{gy:.1f}" x2="{chart_x + chart_w}" y2="{gy:.1f}" stroke="{t["divider"]}" stroke-width="1" stroke-dasharray="2 3" />'
         )
 
-    # 52 bars + 4-week rolling average trend points
     bars_svg = []
     trend_pts: list[tuple[float, float]] = []
     for i, val in enumerate(weekly):
         bx = chart_x + i * step
-        if val == 0:
-            bh = 4.0
-        else:
-            bh = max(7.0, ((val / max_w) ** 0.62) * chart_h)
+        bh = 4.0 if val == 0 else max(7.0, ((val / max_w) ** 0.62) * chart_h)
         by = chart_y + chart_h - bh
-        fill = f"url(#bar-grad-{theme_name})" if i == peak_idx else bar_color(val, max_w, t)
-        delay = (i * 0.014)
+        fill = t["barPeak"] if i == peak_idx else bar_color(val, max_w, t)
+        delay = i * 0.014
         bars_svg.append(
             f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bar_w}" height="{bh:.1f}" rx="2" fill="{fill}" class="bar-anim" style="animation-delay:{delay:.2f}s" />'
         )
@@ -431,7 +406,6 @@ def render_cadence(theme_name: str, t: dict, typo: dict, m: dict) -> str:
 
     trend_d = smooth_trend_path(trend_pts)
 
-    # Peak callout positioned safely near peak bar
     peak_x = chart_x + peak_idx * step + bar_w / 2
     callout_w = 88
     callout_x = min(max(chart_x, peak_x - callout_w / 2), chart_x + chart_w - callout_w)
@@ -445,9 +419,8 @@ def render_cadence(theme_name: str, t: dict, typo: dict, m: dict) -> str:
 {shared_styles(typo)}
 {card_shell(f"cadence-{theme_name}", w, h, t, f"spec-cad-{theme_name}", extra_defs)}
   <text x="24" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="{t['textMuted']}">01 — GITHUB CADENCE (12M)</text>
-  <text x="{w - 24}" y="34" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="{t['accent']}">52W PULSE</text>
+  <text x="{w - 24}" y="34" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="{t['textSecondary']}">52W PULSE</text>
 
-  <!-- Primary KPIs -->
   <g transform="translate(24, 68)">
     <text x="0" y="0" class="sans num" font-size="26" font-weight="800" letter-spacing="-0.7" fill="{t['textPrimary']}">{contrib_str}</text>
     <text x="0" y="19" class="sans" font-size="12" fill="{t['textMuted']}">Contributions</text>
@@ -455,19 +428,17 @@ def render_cadence(theme_name: str, t: dict, typo: dict, m: dict) -> str:
     <text x="150" y="0" class="sans num" font-size="26" font-weight="800" letter-spacing="-0.7" fill="{t['textPrimary']}">{commits_str}</text>
     <text x="150" y="19" class="sans" font-size="12" fill="{t['textMuted']}">Commits</text>
 
-    <text x="300" y="0" class="sans num" font-size="26" font-weight="800" letter-spacing="-0.7" fill="{t['textPrimary']}">{repos_str} <tspan fill="{t['textMuted']}" font-weight="500">/</tspan> {stars_str}<tspan font-size="18" dy="-2" fill="{t['gold']}">★</tspan></text>
+    <text x="300" y="0" class="sans num" font-size="26" font-weight="800" letter-spacing="-0.7" fill="{t['textPrimary']}">{repos_str} <tspan fill="{t['textMuted']}" font-weight="500">/</tspan> {stars_str}<tspan font-size="18" dy="-2" fill="{t['starColor']}">★</tspan></text>
     <text x="300" y="19" class="sans" font-size="12" fill="{t['textMuted']}">Repos · Stars</text>
   </g>
 
-  <!-- Peak Callout -->
-  <rect x="{callout_x:.1f}" y="102" width="{callout_w}" height="19" rx="6" fill="{t['nested']}" stroke="{t['border']}" stroke-width="1" />
-  <text x="{callout_x + callout_w / 2:.1f}" y="115" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="{t['accent']}">PEAK {max_w}/W</text>
+  <rect x="{callout_x:.1f}" y="102" width="{callout_w}" height="19" rx="6" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />
+  <text x="{callout_x + callout_w / 2:.1f}" y="115" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="{t['textPrimary']}">PEAK {max_w}/W</text>
 
-  <!-- Sparkline & Moving Average -->
   <g clip-path="url(#spark-clip-{theme_name})">
     {"".join(grid_svg)}
     {"".join(bars_svg)}
-    <path d="{trend_d}" fill="none" stroke="{t['trendLine']}" stroke-opacity="0.78" stroke-width="1.6" stroke-linecap="round" />
+    <path d="{trend_d}" fill="none" stroke="{t['trendLine']}" stroke-opacity="0.72" stroke-width="1.5" stroke-linecap="round" />
   </g>
   <line x1="24" y1="186" x2="454" y2="186" stroke="{t['divider']}" stroke-width="1" />
 
@@ -497,12 +468,11 @@ def render_milestones(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
 
     for i, item in enumerate(cfg["milestones"]):
         y = y_positions[i]
-        tier = item["tier"]
-        node_color = t["gold"] if tier == "gold" else (t["bronze"] if tier == "bronze" else t["textMuted"])
+        node_color = t["textSecondary"] if i < 2 else t["nodeMuted"]
         badge_label = short_badges.get(item["badge"], item["badge"])
         title_label = short_titles.get(item["title"], item["title"])
-        badge_markup, _ = render_badge(w - 24, y - 16, badge_label, tier, t, pulse=False)
-        rows_svg.append(f"""  <circle cx="28" cy="{y - 4}" r="3.2" fill="{node_color}" />
+        badge_markup, _ = render_badge(w - 24, y - 16, badge_label, False, t)
+        rows_svg.append(f"""  <circle cx="28" cy="{y - 4}" r="2.8" fill="{node_color}" />
   <text x="40" y="{y}" class="sans" font-size="13" font-weight="600" fill="{t['textPrimary']}">{escape(title_label)}</text>
 {badge_markup}""")
         if i < len(cfg["milestones"]) - 1:
@@ -538,7 +508,7 @@ def render_flagship_glyph(kind: str, t: dict) -> str:
     if kind == "ocr":
         return f"""  <g transform="translate(332, 46)">
     <rect x="0" y="0" width="56" height="40" rx="9" fill="{t['nested']}" stroke="{t['border']}" stroke-width="1" />
-    <path d="M12 15 V9 H18 M38 9 H44 V15 M12 25 V31 H18 M38 31 H44 V25" fill="none" stroke="{t['live']}" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M12 15 V9 H18 M38 9 H44 V15 M12 25 V31 H18 M38 31 H44 V25" fill="none" stroke="{t['textMuted']}" stroke-width="1.5" stroke-linecap="round" />
     <line x1="16" y1="16" x2="36" y2="16" stroke="{t['textSecondary']}" stroke-width="1.5" stroke-linecap="round" />
     <line x1="16" y1="21" x2="40" y2="21" stroke="{t['accent']}" stroke-width="1.8" stroke-linecap="round" />
     <line x1="16" y1="26" x2="30" y2="26" stroke="{t['textMuted']}" stroke-width="1.5" stroke-linecap="round" />
@@ -546,21 +516,22 @@ def render_flagship_glyph(kind: str, t: dict) -> str:
     return f"""  <g transform="translate(332, 46)">
     <rect x="0" y="0" width="56" height="40" rx="9" fill="{t['nested']}" stroke="{t['border']}" stroke-width="1" />
     <rect x="13" y="17" width="3.5" height="8" rx="1.7" fill="{t['textMuted']}" />
-    <rect x="20" y="11" width="3.5" height="19" rx="1.7" fill="{t['live']}" />
+    <rect x="20" y="11" width="3.5" height="19" rx="1.7" fill="{t['textSecondary']}" />
     <rect x="27" y="7" width="3.5" height="26" rx="1.7" fill="{t['accent']}" />
-    <rect x="34" y="12" width="3.5" height="17" rx="1.7" fill="{t['live']}" />
+    <rect x="34" y="12" width="3.5" height="17" rx="1.7" fill="{t['textSecondary']}" />
     <rect x="41" y="16" width="3.5" height="9" rx="1.7" fill="{t['textMuted']}" />
   </g>"""
 
 
 def render_flagship_card(theme_name: str, proj: dict, t: dict, typo: dict, stars: int) -> str:
     w, h = 412, 220
-    badge_svg, _ = render_badge(w - 46, 16, proj["badge"], proj["kind"], t, pulse=True)
+    is_live = proj["kind"] == "live"
+    badge_svg, _ = render_badge(w - 46, 16, proj["badge"], is_live, t)
     glyph = render_flagship_glyph(proj["glyph"], t)
     chips = render_chips_row(proj["tags"], 24, 174, t, max_x=w - 24)
     star_chip = ""
     if stars > 0:
-        star_chip = f'<text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="{t["gold"]}">★ {stars}</text>'
+        star_chip = f'<text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="{t["starColor"]}">★ {stars}</text>'
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(proj['title'])} — {escape(proj['hook'])}">
 {shared_styles(typo)}
@@ -572,7 +543,7 @@ def render_flagship_card(theme_name: str, proj: dict, t: dict, typo: dict, stars
 
 {glyph}
   <text x="24" y="74" class="sans" font-size="21" font-weight="750" letter-spacing="-0.4" fill="{t['textPrimary']}">{escape(proj['title'])}</text>
-  <text x="24" y="106" class="mono" font-size="11.5" font-weight="600" fill="{t['accent']}">{escape(proj['hook'])}</text>
+  <text x="24" y="106" class="mono" font-size="11.5" font-weight="500" fill="{t['hookText']}">{escape(proj['hook'])}</text>
 
   <text x="24" y="132" class="sans" font-size="12.5" fill="{t['textSecondary']}">{escape(proj['line1'])}</text>
   <text x="24" y="150" class="sans" font-size="12.5" fill="{t['textSecondary']}">{escape(proj['line2'])}</text>
@@ -585,11 +556,11 @@ def render_flagship_card(theme_name: str, proj: dict, t: dict, typo: dict, stars
 def render_compact_card(theme_name: str, proj: dict, t: dict, typo: dict, stars: int) -> str:
     w, h = 412, 168
     is_live = proj["kind"] == "live"
-    badge_svg, _ = render_badge(w - 46, 16, proj["badge"], proj["kind"], t, pulse=is_live)
+    badge_svg, _ = render_badge(w - 46, 16, proj["badge"], is_live, t)
     chips = render_chips_row(proj["tags"], 24, 124, t, max_x=w - 24)
     star_chip = ""
     if stars > 0:
-        star_chip = f'<text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="{t["gold"]}">★ {stars}</text>'
+        star_chip = f'<text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="{t["starColor"]}">★ {stars}</text>'
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(proj['title'])}">
 {shared_styles(typo)}
@@ -612,8 +583,8 @@ def render_live_label(theme_name: str, t: dict, typo: dict) -> str:
     w, h = 114, 34
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Live URLs">
 {shared_styles(typo)}
-  <circle cx="10" cy="17" r="3.5" fill="{t['live']}" class="pulse-dot" />
-  <text x="22" y="21" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="{t['textMuted']}">LIVE URLS</text>
+  <circle cx="10" cy="17" r="2.5" fill="{t['liveDot']}" class="pulse-dot" />
+  <text x="21" y="21" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="{t['textMuted']}">LIVE URLS</text>
 </svg>
 """
 
@@ -622,9 +593,9 @@ def render_live_pill(theme_name: str, label: str, width: int, t: dict, typo: dic
     h = 34
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" width="{width}" height="{h}" role="img" aria-label="{escape(label)}">
 {shared_styles(typo)}
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="10" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1" />
-  <circle cx="14" cy="17" r="2.8" fill="{t['live']}" />
-  <text x="25" y="21" class="mono" font-size="11.5" font-weight="600" fill="{t['textSecondary']}">{escape(label)}</text>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="10" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />
+  <circle cx="14" cy="17" r="2.5" fill="{t['liveDot']}" />
+  <text x="25" y="21" class="mono" font-size="11.5" font-weight="600" fill="{t['pillText']}">{escape(label)}</text>
   <text x="{width - 13}" y="21" text-anchor="end" class="sans" font-size="12" fill="{t['textMuted']}">↗</text>
 </svg>
 """
@@ -639,10 +610,8 @@ def render_experience(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
   <text x="24" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="{t['textMuted']}">EXPERIENCE</text>
   <text x="{w - 24}" y="34" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="{t['textSecondary']}">1+ YR PRODUCTION</text>
 
-  <!-- Animated Past Timeline Connector -->
-  <line x1="30" y1="73" x2="30" y2="213" stroke="{t['pastNode']}" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" class="signal-flow" />
+  <line x1="30" y1="73" x2="30" y2="213" stroke="{t['pastNode']}" stroke-opacity="0.40" stroke-width="1.5" stroke-dasharray="4 4" class="signal-flow" />
 
-  <!-- Past Role 1 (Hollow Slate Node) -->
   <circle cx="30" cy="68" r="4.5" fill="{t['surface']}" stroke="{t['pastNode']}" stroke-width="2" />
   <text x="46" y="72" class="sans" font-size="14.5" font-weight="700" fill="{t['textPrimary']}">{escape(exp0['role'])}</text>
   <text x="{w - 24}" y="72" text-anchor="end" class="mono" font-size="11.5" fill="{t['textMuted']}">{escape(exp0['period'])}</text>
@@ -650,14 +619,12 @@ def render_experience(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
   <text x="46" y="114" class="sans" font-size="12.5" fill="{t['textMuted']}">{escape(exp0['line1'])}</text>
   <text x="46" y="132" class="sans" font-size="12.5" fill="{t['textMuted']}">{escape(exp0['line2'])}</text>
 
-  <!-- Quantified Impact Chip -->
-  <rect x="46" y="144" width="328" height="28" rx="7" fill="{t['accentSoft']}" fill-opacity="{t['accentSoftOpacity']}" stroke="{t['accentBorder']}" stroke-opacity="{t['accentBorderOpacity']}" stroke-width="1" />
-  <text x="58" y="162" class="mono" font-size="11.5" font-weight="700" fill="{t['accent']}">{escape(exp0['impactMetric'])}</text>
+  <rect x="46" y="144" width="328" height="28" rx="7" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />
+  <text x="58" y="162" class="mono" font-size="11.5" font-weight="700" fill="{t['textPrimary']}">{escape(exp0['impactMetric'])}</text>
   <text x="122" y="162" class="sans" font-size="12" fill="{t['textSecondary']}">{escape(exp0['impactLabel'])}</text>
 
   <line x1="46" y1="188" x2="{w - 24}" y2="188" stroke="{t['divider']}" stroke-width="1" />
 
-  <!-- Past Role 2 (Hollow Slate Node) -->
   <circle cx="30" cy="216" r="4.5" fill="{t['surface']}" stroke="{t['pastNode']}" stroke-width="2" />
   <text x="46" y="220" class="sans" font-size="14.5" font-weight="700" fill="{t['textPrimary']}">{escape(exp1['role'])}</text>
   <text x="{w - 24}" y="220" text-anchor="end" class="mono" font-size="11.5" fill="{t['textMuted']}">{escape(exp1['period'])}</text>
@@ -677,7 +644,7 @@ def render_stack(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
         y_lbl = tier_y[idx]
         y_chip = y_lbl + 10
         tiers_svg.append(
-            f'  <text x="24" y="{y_lbl}" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="{t["accent"]}">{escape(tier["category"])}</text>'
+            f'  <text x="24" y="{y_lbl}" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.0" fill="{t["textSecondary"]}">{escape(tier["category"])}</text>'
         )
         cx = 24
         for item in tier["items"]:
@@ -688,7 +655,7 @@ def render_stack(theme_name: str, t: dict, typo: dict, cfg: dict) -> str:
             if cx + cw > w - 24:
                 break
             tiers_svg.append(
-                f'  <rect x="{cx}" y="{y_chip}" width="{cw}" height="26" rx="7" fill="{t["nested"]}" stroke="{t["border"]}" stroke-width="1" />'
+                f'  <rect x="{cx}" y="{y_chip}" width="{cw}" height="26" rx="7" fill="{t["nested"]}" stroke="{t["pillBorder"]}" stroke-width="1" />'
             )
             if has_icon:
                 tiers_svg.append(
@@ -715,8 +682,8 @@ def render_footer_status(theme_name: str, t: dict, typo: dict, cfg: dict) -> str
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(cfg['identity']['footerStatus'])}">
 {shared_styles(typo)}
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1" />
-  <circle cx="18" cy="22" r="3.5" fill="{t['accent']}" class="pulse-dot" />
-  <text x="32" y="26" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="{t['textSecondary']}">{escape(cfg['identity']['footerStatus'])}</text>
+  <circle cx="18" cy="22" r="2.5" fill="{t['accent']}" class="pulse-dot" />
+  <text x="31" y="26" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="{t['textSecondary']}">{escape(cfg['identity']['footerStatus'])}</text>
 </svg>
 """
 
@@ -725,7 +692,7 @@ def render_footer_pill(theme_name: str, label: str, width: int, t: dict, typo: d
     h = 44
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" width="{width}" height="{h}" role="img" aria-label="{escape(label)}">
 {shared_styles(typo)}
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" rx="12" fill="{t['nested']}" stroke="{t['pillBorder']}" stroke-width="1" />
   <text x="14" y="26" class="mono" font-size="11.5" font-weight="600" fill="{t['textPrimary']}">{escape(label)}</text>
   <text x="{width - 13}" y="26" text-anchor="end" class="sans" font-size="12" fill="{t['textMuted']}">↗</text>
 </svg>
@@ -788,7 +755,6 @@ def resolve_metrics(cfg: dict, use_mock: bool, stats_json: Path | None) -> dict:
 
     try:
         live = fetch_live_metrics(cfg["username"], token)
-        # Guard against GITHUB_TOKEN omitting private repo contributions in CI
         if live["contributions"] < fallback["contributions"]:
             print(
                 f"Live token returned {live['contributions']} contributions (< baseline {fallback['contributions']}); "
@@ -806,7 +772,7 @@ def resolve_metrics(cfg: dict, use_mock: bool, stats_json: Path | None) -> dict:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Compile dual-theme GitHub Profile Bento SVGs.")
+    parser = argparse.ArgumentParser(description="Compile dual-theme monochrome GitHub Profile Bento SVGs.")
     parser.add_argument("--mock", action="store_true", help="Use fallbackMetrics without calling GitHub API.")
     parser.add_argument("--stats-json", type=Path, help="Optional cached GraphQL JSON response.")
     args = parser.parse_args()
@@ -864,7 +830,7 @@ def main() -> None:
                 render_footer_pill(theme_name, link["label"], footer_widths[link["id"]], theme_tokens, typo)
             )
 
-    print("Compiled dark & light Bento SVGs into", ASSETS_DIR)
+    print("Compiled monochrome dark & light Bento SVGs into", ASSETS_DIR)
 
 
 if __name__ == "__main__":
