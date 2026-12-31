@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" width="880" alt="Asad Jafri — Software Engineer building backend, full-stack, and AI systems">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2">
+    <img src="./assets/hero-dark.svg?v=2" width="880" alt="Asad Jafri — Software Engineer building backend, full-stack, and AI systems">
   </picture>
 </p>
 
@@ -55,17 +55,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-exp-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-exp-light.svg">
-    <img src="./assets/sec-exp-dark.svg" width="880" alt="04 — Experience & Architecture">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-exp-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-exp-light.svg?v=2">
+    <img src="./assets/sec-exp-dark.svg?v=2" width="880" alt="04 — Experience & Architecture">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img src="./assets/stack-dark.svg" width="880" alt="Experience at Neospark Solutions and Core Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2">
+    <img src="./assets/stack-dark.svg?v=2" width="880" alt="Experience at Neospark Solutions and Core Stack">
   </picture>
 </p>
 

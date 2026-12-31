@@ -199,8 +199,8 @@ def render_hero(theme_name: str, t: dict[str, str]) -> str:
     <line x1="40" y1="214" x2="840" y2="214" stroke="{t['divider']}" stroke-width="1" />
 
     <g transform="translate(40, 238)">
-      <text x="0" y="0" font-family="{MONO}" font-size="9.5" letter-spacing="1.4" fill="{t['muted']}">ROLE</text>
-      <text x="0" y="19" font-family="{SANS}" font-size="13" font-weight="600" fill="{t['text']}">Neospark Solutions</text>
+      <text x="0" y="0" font-family="{MONO}" font-size="9.5" letter-spacing="1.4" fill="{t['muted']}">EXPERIENCE</text>
+      <text x="0" y="19" font-family="{SANS}" font-size="13" font-weight="600" fill="{t['text']}">1+ Year · Production</text>
 
       <line x1="196" y1="-10" x2="196" y2="24" stroke="{t['divider']}" stroke-width="1" />
       <text x="218" y="0" font-family="{MONO}" font-size="9.5" letter-spacing="1.4" fill="{t['muted']}">EDUCATION</text>
@@ -435,14 +435,14 @@ def render_experience_stack(t: dict[str, str]) -> str:
   <!-- Left Card: Experience -->
   <g>
     <rect x="0.5" y="0.5" width="432" height="281" rx="14" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1" />
-    <text x="26" y="34" font-family="{MONO}" font-size="10" font-weight="600" letter-spacing="1.5" fill="{t['muted']}">EXPERIENCE</text>
-    <text x="406" y="34" text-anchor="end" font-family="{MONO}" font-size="10" letter-spacing="1" fill="{t['accent']}">AUSTRALIA · REMOTE</text>
+    <text x="26" y="34" font-family="{MONO}" font-size="10" font-weight="600" letter-spacing="1.5" fill="{t['muted']}">EXPERIENCE · REMOTE (AU)</text>
+    <text x="406" y="34" text-anchor="end" font-family="{MONO}" font-size="10" font-weight="600" letter-spacing="1" fill="{t['accent']}">1+ YR PRODUCTION</text>
 
     <g transform="translate(26, 64)">
       <circle cx="4" cy="5" r="3.5" fill="{t['accent']}" />
       <text x="18" y="9" font-family="{SANS}" font-size="14.5" font-weight="700" fill="{t['text']}">Software Developer</text>
-      <text x="380" y="9" text-anchor="end" font-family="{MONO}" font-size="10" fill="{t['muted']}">JUN 2026 — NOW</text>
-      <text x="18" y="28" font-family="{SANS}" font-size="12.5" font-weight="500" fill="{t['sub']}">Neospark Solutions</text>
+      <text x="380" y="9" text-anchor="end" font-family="{MONO}" font-size="10" fill="{t['muted']}">2026</text>
+      <text x="18" y="28" font-family="{SANS}" font-size="12.5" font-weight="500" fill="{t['sub']}">Neospark Solutions (Past)</text>
       <text x="18" y="47" font-family="{SANS}" font-size="12" fill="{t['muted']}">Multi-tenant SaaS, Stripe/Xero payments, adaptive</text>
       <text x="18" y="63" font-family="{SANS}" font-size="12" fill="{t['muted']}">learning workflows &amp; Chrome MV3 extensions.</text>
 
@@ -455,7 +455,7 @@ def render_experience_stack(t: dict[str, str]) -> str:
 
       <circle cx="4" cy="138" r="3.5" fill="{t['sub']}" />
       <text x="18" y="142" font-family="{SANS}" font-size="14" font-weight="700" fill="{t['text']}">Software Development Intern</text>
-      <text x="380" y="142" text-anchor="end" font-family="{MONO}" font-size="10" fill="{t['muted']}">NOV 25 — JUN 26</text>
+      <text x="380" y="142" text-anchor="end" font-family="{MONO}" font-size="10" fill="{t['muted']}">2025 — 2026</text>
       <text x="18" y="161" font-family="{SANS}" font-size="12.5" font-weight="500" fill="{t['sub']}">Neospark Solutions</text>
       <text x="18" y="180" font-family="{SANS}" font-size="12" fill="{t['muted']}">Resumable AI document translation, page-aware</text>
       <text x="18" y="196" font-family="{SANS}" font-size="12" fill="{t['muted']}">OCR pipelines, and SSE usage billing.</text>
@@ -508,7 +508,7 @@ def main() -> None:
             render_section_header("03", "SELECTED WORK", "OPEN SOURCE & LIVE PRODUCTION", palette)
         )
         (ASSETS / f"sec-exp-{theme_name}.svg").write_text(
-            render_section_header("04", "EXPERIENCE & ARCHITECTURE", "2025 — PRESENT", palette)
+            render_section_header("04", "EXPERIENCE & ARCHITECTURE", "1+ YEAR PRODUCTION", palette)
         )
 
         # Project Cards
