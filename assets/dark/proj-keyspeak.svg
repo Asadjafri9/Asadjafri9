@@ -39,7 +39,7 @@
   <rect x="0.5" y="0.5" width="411" height="167" rx="14" fill="#131316" stroke="#27272A" stroke-width="1" />
   <rect x="1.5" y="1.5" width="409" height="165" rx="13" fill="none" stroke="url(#spec-proj-keyspeak-dark)" stroke-width="1" />
   <text x="24" y="32" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.0" fill="#71717A">03</text>
-  <text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="#D4D4D8">★ 2</text>
+  <text x="52" y="32" class="mono" font-size="11.5" font-weight="600" fill="#D4D4D8">★ 4</text>
   <rect x="265" y="16" width="101" height="24" rx="12" fill="#1B1B1F" stroke="#2E2E34" stroke-width="1" />
   <text x="315.5" y="32" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#D4D4D8">OPEN SOURCE</text>
   <text x="388" y="33" text-anchor="end" class="sans" font-size="15" font-weight="600" fill="#71717A">↗</text>
